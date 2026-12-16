@@ -4,7 +4,7 @@
   "name": "Solaar",
   "description": "Manage Logitech keyboards, mice and trackpads.",
   "version": "1.1.19",
-  "image": "ghcr.io/containerpak/solaar@sha256:e94c991570db936a5438a5b3696e17ace40bfb99b2595d73ace7c77b29ff8f14",
+  "image": "ghcr.io/containerpak/solaar@sha256:9a5a0f3c06d4b71b6341d1d602174bed39b8521ba2adf335049fb3ff3dfcb896",
   "binaries": [
     "/usr/bin/solaar"
   ],
